@@ -1,0 +1,6 @@
+@SWI_RickAndMorty_HostAddress = http://localhost:5145
+
+GET {{SWI_RickAndMorty_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
